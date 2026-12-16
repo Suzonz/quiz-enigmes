@@ -12,33 +12,33 @@ while (end == 0) {
 
     /* ONE */
 
-    /*     let riddleOne = prompt("")
-        riddleOne = prompt("Au secours ! Quinze personnes sont piégées sur un navire en train de sombrer. ")
-        riddleOne = prompt("Le bateau va couler dans très exactement vingt minutes. ")
-        riddleOne = prompt("Leur seule chance de survie est le canot de sauvetage qui ne peut prendre que cinq personnes à son bord. ")
-        riddleOne = prompt("Histoire d'arranger les choses, les eaux sont infestées par de dangereux requins mangeurs d'hommes. Nager est donc hors de question ! ")
-        riddleOne = prompt("Un aller - retour en direction de l'île la plus proche prend environ neuf minutes. ")
-            riddleOne = prompt("")
+    let riddleOne = prompt("")
+    riddleOne = prompt("Au secours ! Quinze personnes sont piégées sur un navire en train de sombrer. ")
+    riddleOne = prompt("Le bateau va couler dans très exactement vingt minutes. ")
+    riddleOne = prompt("Leur seule chance de survie est le canot de sauvetage qui ne peut prendre que cinq personnes à son bord. ")
+    riddleOne = prompt("Histoire d'arranger les choses, les eaux sont infestées par de dangereux requins mangeurs d'hommes. Nager est donc hors de question ! ")
+    riddleOne = prompt("Un aller - retour en direction de l'île la plus proche prend environ neuf minutes. ")
+    riddleOne = prompt("")
     riddleOne = prompt("Combien de personnes pourront être sauvées ? ")
-        riddleOne = prompt("12, 13, 14 ou 15 ? ")
-        let answer = prompt("Répyonse : ")
-        while (answer != 12 || answer != 13 || answer != 14 || answer != 15) {
-            if (answer == 13) {
-                let rightAnswer = prompt("")
-                rightAnswer = prompt("Bonne répyonse ᓚ(=🝦 ﻌ 🝦 =) ")
-                rightAnswer = prompt("Une minute de silence pour les deux malheureux qui ne s'en sont pas sortis... ")
-                break
-                point++
-            } else if (answer == 12 || answer == 14 || answer == 15) {
-                wrongAnswer = prompt("Mauvaise répyonse (=🝦 ㅅ 🝦 =)⟆ ")
-                break
-            } else {
-                let error = prompt("Erreur de saisie ")
-                riddleOne = prompt("Combien de personnes pourront être sauvées ? ")
-                riddleOne = prompt("12, 13, 14 ou 15 ? ")
-                answer = prompt("Répyonse : ")
-            }
-        } */
+    riddleOne = prompt("12, 13, 14 ou 15 ? ")
+    let answer = prompt("Répyonse : ")
+    while (answer != 12 || answer != 13 || answer != 14 || answer != 15) {
+        if (answer == 13) {
+            let rightAnswer = prompt("")
+            rightAnswer = prompt("Bonne répyonse ᓚ(=🝦 ﻌ 🝦 =) ")
+            rightAnswer = prompt("Une minute de silence pour les deux malheureux qui ne s'en sont pas sortis... ")
+            break
+            point++
+        } else if (answer == 12 || answer == 14 || answer == 15) {
+            wrongAnswer = prompt("Mauvaise répyonse (=🝦 ㅅ 🝦 =)⟆ ")
+            break
+        } else {
+            let error = prompt("Erreur de saisie ")
+            riddleOne = prompt("Combien de personnes pourront être sauvées ? ")
+            riddleOne = prompt("12, 13, 14 ou 15 ? ")
+            answer = prompt("Répyonse : ")
+        }
+    }
 
 
     /* TWO */
@@ -52,7 +52,7 @@ while (end == 0) {
     riddleTwo = prompt("7, 8, 9 ou 10 ? ")
     answer = prompt("Répyonse : ")
 
-    while (answer != 7 || answer != 8 || answer != 9 || answer != 10 ) {
+    while (answer != 7 || answer != 8 || answer != 9 || answer != 10) {
         if (answer == 8) {
             rightAnswer = prompt("Bonne répyonse ᓚ(=🝦 ﻌ 🝦 =) ")
             rightAnswer = prompt("Il doit avant tout prendre sa première gélule et n'a donc plus besoin de la numéroter ")
@@ -90,7 +90,7 @@ while (end == 0) {
     riddleThree = prompt("1, 2, 3 ou 4 ? ")
     answer = prompt("Répyonse : ")
 
-    while (answer != 1 || answer != 2 || answer != 3 || answer != 4 ) {
+    while (answer != 1 || answer != 2 || answer != 3 || answer != 4) {
         if (answer == 1) {
             rightAnswer = prompt("Bonne répyonse ᓚ(=🝦 ﻌ 🝦 =) ")
             rightAnswer = prompt("Chaque suspect accusait un nombre différent de personnes, contredisant ainsi les autres ")
@@ -112,7 +112,7 @@ while (end == 0) {
 
     /* FIVE */
 
-    /*let riddleFive = prompt("")
+    let riddleFive = prompt("")
     riddleFive = prompt("On verse de l'eau dans un réservoir de 2,5m de profondeur pendant 8 heures, en commençant à 9h du matin ")
     riddleFive = prompt("Le niveau de l'eau monte de 60cm au cours de la journée ")
     riddleFive = prompt("Cependant, il semble que le réservoir soit percé car, le lendemain, le niveau de l'eau est descendu de 20cm ")
@@ -138,7 +138,7 @@ while (end == 0) {
             riddleFive = prompt("6, 7, 8 ou 9 ? ")
             answer = prompt("Répyonse : ")
         }
-    } */
+    } 
 
 
     /* SIX */
@@ -153,11 +153,10 @@ while (end == 0) {
     answer = prompt("Répyonse : ")
 
 
-    while (answer != 6 || answer != 36 || answer != 216 || answer != 1296 ) {
+    while (answer != 6 || answer != 36 || answer != 216 || answer != 1296) {
         if (answer == 6) {
             rightAnswer = prompt("Bonne répyonse ᓚ(=🝦 ﻌ 🝦 =) ")
             rightAnswer = prompt("Le fait que vous ayez obtenu un trois trois fois de suite auparavant ne change rien ")
-            rightAnswer = prompt("Mais en fait, le réservoir commence à 200cm le matin du sixième jour et gagne 60cm d'eau au cours de la journée, faisant ainsi déborder le réservoir ")
             rightAnswer = prompt("Vous devez simplement connaître la probabilité d'obtenir un trois sur un lancer ")
             rightAnswer = prompt("La répyonse est donc évidente: une chance sur six ")
             point++
@@ -186,7 +185,7 @@ while (end == 0) {
     answer = prompt("Répyonse : ")
 
 
-    while (answer != 1 || answer != 2 || answer != 3 || answer != 4 ) {
+    while (answer != 1 || answer != 2 || answer != 3 || answer != 4) {
         if (answer == 2) {
             rightAnswer = prompt("Bonne répyonse ᓚ(=🝦 ﻌ 🝦 =) ")
             rightAnswer = prompt("Le garçon possède deux serpents ")
@@ -217,11 +216,11 @@ while (end == 0) {
     riddleEight = prompt("A chaque fois qu'il s'arrête sur le 6, il murmure \u00ab 20 \u00bb ")
     riddleEight = prompt("")
     riddleEight = prompt("Le garçon lance le dé et vient de sortir un 3. Quel nombre va-t-il murmurer cette fois ? ")
-    riddleEight = prompt("10, 17, 19 ou 25 ? ")
+    riddleEight = prompt("10, 17, 18 ou 19 ? ")
     answer = prompt("Répyonse : ")
 
 
-    while (answer != 10 || answer != 17 || answer != 19 || answer != 25 ) {
+    while (answer != 10 || answer != 17 || answer != 18 || answer != 19) {
         if (answer == 17) {
             rightAnswer = prompt("Bonne répyonse ᓚ(=🝦 ﻌ 🝦 =) ")
             rightAnswer = prompt("Le garçon compte le nombre de points actuellement visibles sur le dé ")
@@ -229,13 +228,13 @@ while (end == 0) {
             rightAnswer = prompt("Les deux faces opposées d'un dé donnent toujours une somme de 7, il est donc facile de calculer la somme de tous les points des faces visibles d'un dé ")
             point++
             break
-        } else if (answer == 10 || answer == 19 || answer == 25) {
+        } else if (answer == 10 || answer == 18 || answer == 19) {
             wrongAnswer = prompt("Mauvaise répyonse (=🝦 ㅅ 🝦 =)⟆ ")
             break
         } else {
             error = prompt("Erreur de saisie ")
             riddleEight = prompt("Quel nombre va murmurer le garcon cette fois ? ")
-            riddleEight = prompt("10, 17, 19 ou 25 ? ")
+            riddleEight = prompt("10, 17, 18 ou 19 ? ")
             answer = prompt("Répyonse : ")
         }
     }
